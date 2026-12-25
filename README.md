@@ -1,5 +1,7 @@
 # The relaxation time is not the value of a flow program
 
+Zenodo: [doi:10.5281/zenodo.24064362](https://doi.org/10.5281/zenodo.24064362) (all versions).
+
 Yitzchak Shmalo
 
 Aldous and Fill (*Reversible Markov Chains and Random Walks on Graphs*, Open Problem 3.44) ask whether the relaxation time tau_2 = 1/(1 - lambda_2) of a reversible Markov chain has a characterization as exactly an infimum over flows. Their Chapter 4 bounds tau_2 above by minima of congestion functionals over flows.
